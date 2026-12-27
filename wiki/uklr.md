@@ -11,7 +11,7 @@ files: [DESCRIPTION, R, .github/workflows]
 ---
 # uklr
 
-R package on CRAN: a client for HM Land Registry open data (house price index, price paid, transactions) over SPARQL.
+R package: a client for HM Land Registry open data (house price index, price paid, transactions) over SPARQL. CRAN archived it on 2026-03-21 because check issues were not corrected; install it from GitHub.
 
 ## Stack
 R, with httr and jsonlite. No API key. Imports: `DESCRIPTION`.
