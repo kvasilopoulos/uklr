@@ -16,3 +16,7 @@
 ^doc$
 ^Makefile$
 ^.claude$
+^tasks$
+^CLAUDE\.md$
+^wiki$
+^knowledge$
