@@ -6,3 +6,6 @@ doc
 Meta
 docs
 .claude
+*.Rcheck
+*.tar.gz
+CRAN-SUBMISSION

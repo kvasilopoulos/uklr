@@ -16,6 +16,7 @@
 ^doc$
 ^Makefile$
 ^.claude$
+^CRAN-SUBMISSION$
 ^tasks$
 ^CLAUDE\.md$
 ^wiki$
