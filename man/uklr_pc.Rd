@@ -12,7 +12,7 @@ A tibble with 1,759,911 rows and 2 variables:
 }
 }
 \source{
-\url{http://ec.europa.eu/eurostat/tercet/}
+\url{https://ec.europa.eu/eurostat/tercet/}
 }
 \usage{
 uklr_pc

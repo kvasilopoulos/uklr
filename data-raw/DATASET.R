@@ -1,7 +1,7 @@
 library(tidyverse)
 
 # POSTAL CODE TO NUTS3
-download.file("http://ec.europa.eu/eurostat/tercet/download.do?file=pc2018_uk_NUTS-2016_v2.0.zip",
+download.file("https://ec.europa.eu/eurostat/tercet/download.do?file=pc2018_uk_NUTS-2016_v2.0.zip",
               "data-raw/zip_pc.zip")
 unzip("data-raw/zip_pc.zip", exdir = "data-raw")
 
