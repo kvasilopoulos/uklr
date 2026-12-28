@@ -112,52 +112,15 @@ items.</p></dd>
     <h2>Examples</h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="fu">ukppd_get</span><span class="op">(</span><span class="st">"PL6 8RU"</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 37 × 4</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    postcode amount date       category                       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> PL6 8RU   <span style="text-decoration: underline;">56</span>000 1999-11-08 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> PL6 8RU  <span style="text-decoration: underline;">230</span>000 2022-03-28 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> PL6 8RU   <span style="text-decoration: underline;">58</span>000 2000-05-19 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> PL6 8RU  <span style="text-decoration: underline;">180</span>000 2014-06-02 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> PL6 8RU  <span style="text-decoration: underline;">149</span>950 2002-11-08 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> PL6 8RU  <span style="text-decoration: underline;">227</span>000 2007-06-29 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> PL6 8RU  <span style="text-decoration: underline;">100</span>000 2003-04-17 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> PL6 8RU  <span style="text-decoration: underline;">113</span>000 2003-09-05 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> PL6 8RU  <span style="text-decoration: underline;">199</span>950 2004-07-21 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> PL6 8RU  <span style="text-decoration: underline;">120</span>000 2004-03-26 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 27 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu">ukppd_get</span><span class="op">(</span><span class="st">"PL6 8RU"</span>, start_date <span class="op">=</span> <span class="st">"2001-01-01"</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 35 × 4</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    postcode amount date       category                       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> PL6 8RU  <span style="text-decoration: underline;">230</span>000 2022-03-28 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> PL6 8RU  <span style="text-decoration: underline;">180</span>000 2014-06-02 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> PL6 8RU  <span style="text-decoration: underline;">149</span>950 2002-11-08 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> PL6 8RU  <span style="text-decoration: underline;">227</span>000 2007-06-29 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> PL6 8RU  <span style="text-decoration: underline;">100</span>000 2003-04-17 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> PL6 8RU  <span style="text-decoration: underline;">113</span>000 2003-09-05 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> PL6 8RU  <span style="text-decoration: underline;">199</span>950 2004-07-21 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> PL6 8RU  <span style="text-decoration: underline;">120</span>000 2004-03-26 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> PL6 8RU  <span style="text-decoration: underline;">145</span>000 2006-08-18 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> PL6 8RU  <span style="text-decoration: underline;">126</span>950 2004-03-19 Standard price paid transaction</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 25 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu">ukppd_get</span><span class="op">(</span><span class="st">"PL6 8RU"</span>, item <span class="op">=</span> <span class="st">"newBuild"</span>, optional_item <span class="op">=</span> <span class="st">"street"</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 37 × 6</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    postcode amount date       category                        newBuild street   </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span> <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                           <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>    </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> PL6 8RU   <span style="text-decoration: underline;">56</span>000 1999-11-08 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> PL6 8RU  <span style="text-decoration: underline;">230</span>000 2022-03-28 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> PL6 8RU   <span style="text-decoration: underline;">58</span>000 2000-05-19 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> PL6 8RU  <span style="text-decoration: underline;">180</span>000 2014-06-02 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> PL6 8RU  <span style="text-decoration: underline;">149</span>950 2002-11-08 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> PL6 8RU  <span style="text-decoration: underline;">227</span>000 2007-06-29 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> PL6 8RU  <span style="text-decoration: underline;">100</span>000 2003-04-17 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> PL6 8RU  <span style="text-decoration: underline;">113</span>000 2003-09-05 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> PL6 8RU  <span style="text-decoration: underline;">199</span>950 2004-07-21 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> PL6 8RU  <span style="text-decoration: underline;">120</span>000 2004-03-26 Standard price paid transaction false    PATTINSO…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 27 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>

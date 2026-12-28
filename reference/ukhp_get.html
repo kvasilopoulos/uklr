@@ -128,105 +128,18 @@ categories.</p></dd>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># This is case sensitive</span></span></span>
 <span class="r-in"><span><span class="fu">ukhp_get</span><span class="op">(</span><span class="st">"england"</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 703 × 3</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    region  date       housePriceIndex</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;fct&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>               <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> england 1969-01-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 693 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># However you can use regular expression instead of exact match</span></span></span>
 <span class="r-in"><span><span class="fu">ukhp_get</span><span class="op">(</span><span class="st">"england"</span>, regexp <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 1,500 × 3</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    region  date       housePriceIndex</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;fct&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>               <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> england 1968-04-01             1.1</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> england 1968-07-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> england 1968-10-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> england 1969-01-01             1.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 1,490 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># For all available items</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="ukhp_avail_items.html">ukhp_avail_items</a></span><span class="op">(</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [1] "averagePrice"                             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [2] "housePriceIndex"                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [3] "percentageChange"                         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [4] "percentageAnnualChange"                   </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [5] "salesVolume"                              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [6] "averagePriceDetached"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [7] "housePriceIndexDetached"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [8] "percentageChangeDetached"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [9] "percentageAnnualChangeDetached"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [10] "averagePriceSemiDetached"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [11] "housePriceIndexSemiDetached"              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [12] "percentageChangeSemiDetached"             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [13] "percentageAnnualChangeSemiDetached"       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [14] "averagePriceTerraced"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [15] "housePriceIndexTerraced"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [16] "percentageChangeTerraced"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [17] "percentageAnnualChangeTerraced"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [18] "averagePriceFlatMaisonette"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [19] "housePriceIndexFlatMaisonette"            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [20] "percentageChangeFlatMaisonette"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [21] "percentageAnnualChangeFlatMaisonette"     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [22] "averagePriceCash"                         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [23] "housePriceIndexCash"                      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [24] "percentageChangeCash"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [25] "percentageAnnualChangeCash"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [26] "averagePriceMortgage"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [27] "housePriceIndexMortgage"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [28] "percentageChangeMortgage"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [29] "percentageAnnualChangeMortgage"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [30] "averagePriceFirstTimeBuyer"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [31] "housePriceIndexFirstTimeBuyer"            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [32] "percentageChangeFirstTimeBuyer"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [33] "percentageAnnualChangeFirstTimeBuyer"     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [34] "averagePriceFormerOwnerOccupier"          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [35] "housePriceIndexFormerOwnerOccupier"       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [36] "percentageChangeFormerOwnerOccupier"      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [37] "percentageAnnualChangeFormerOwnerOccupier"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [38] "averagePriceNewBuild"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [39] "housePriceIndexNewBuild"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [40] "percentageChangeNewBuild"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [41] "percentageAnnualChangeNewBuild"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [42] "averagePriceExistingProperty"             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [43] "housePriceIndexExistingProperty"          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [44] "percentageChangeExistingProperty"         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [45] "percentageAnnualChangeExistingProperty"   </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [46] "salesVolumeExistingProperty"              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [47] "salesVolumeNewBuild"                      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [48] "salesVolumeCash"                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [49] "salesVolumeMortgage"                      </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu">ukhp_get</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"england"</span>, <span class="st">"wales"</span><span class="op">)</span>, item <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"salesVolume"</span>, <span class="st">"housePriceIndexDetached"</span><span class="op">)</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 760 × 4</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    region  date       salesVolume housePriceIndexDetached</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;fct&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>           <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>                   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> england 1995-12-01       <span style="text-decoration: underline;">69</span>345                    18.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span> england 1995-03-01       <span style="text-decoration: underline;">67</span>025                    18.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span> england 1996-02-01       <span style="text-decoration: underline;">51</span>401                    18.2</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span> england 1995-02-01       <span style="text-decoration: underline;">47</span>880                    18.3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span> england 1996-01-01       <span style="text-decoration: underline;">48</span>694                    18.3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span> england 1996-03-01       <span style="text-decoration: underline;">68</span>453                    18.3</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span> england 1995-11-01       <span style="text-decoration: underline;">63</span>955                    18.4</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> england 1995-05-01       <span style="text-decoration: underline;">64</span>192                    18.4</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> england 1995-06-01       <span style="text-decoration: underline;">72</span>640                    18.4</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> england 1995-09-01       <span style="text-decoration: underline;">67</span>251                    18.4</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 750 more rows</span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>

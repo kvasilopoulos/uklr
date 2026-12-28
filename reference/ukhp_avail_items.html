@@ -81,63 +81,13 @@ and <code>ukhp_avail_date_last</code> displays the last available date.</p>
     <h2>Examples</h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu">ukhp_avail_regions</span><span class="op">(</span><span class="op">)</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">10</span><span class="op">]</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [1] "north-down-and-ards"      "east-riding-of-yorkshire"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [3] "hounslow"                 "west-berkshire"          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [5] "north-yorkshire"          "derry-and-strabane"      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [7] "runnymede"                "lewisham"                </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [9] "thanet"                   "erewash"                 </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NULL</span>
 <span class="r-in"><span><span class="fu">ukhp_avail_items</span><span class="op">(</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [1] "averagePrice"                             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [2] "housePriceIndex"                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [3] "percentageChange"                         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [4] "percentageAnnualChange"                   </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [5] "salesVolume"                              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [6] "averagePriceDetached"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [7] "housePriceIndexDetached"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [8] "percentageChangeDetached"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>  [9] "percentageAnnualChangeDetached"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [10] "averagePriceSemiDetached"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [11] "housePriceIndexSemiDetached"              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [12] "percentageChangeSemiDetached"             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [13] "percentageAnnualChangeSemiDetached"       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [14] "averagePriceTerraced"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [15] "housePriceIndexTerraced"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [16] "percentageChangeTerraced"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [17] "percentageAnnualChangeTerraced"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [18] "averagePriceFlatMaisonette"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [19] "housePriceIndexFlatMaisonette"            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [20] "percentageChangeFlatMaisonette"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [21] "percentageAnnualChangeFlatMaisonette"     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [22] "averagePriceCash"                         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [23] "housePriceIndexCash"                      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [24] "percentageChangeCash"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [25] "percentageAnnualChangeCash"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [26] "averagePriceMortgage"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [27] "housePriceIndexMortgage"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [28] "percentageChangeMortgage"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [29] "percentageAnnualChangeMortgage"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [30] "averagePriceFirstTimeBuyer"               </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [31] "housePriceIndexFirstTimeBuyer"            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [32] "percentageChangeFirstTimeBuyer"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [33] "percentageAnnualChangeFirstTimeBuyer"     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [34] "averagePriceFormerOwnerOccupier"          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [35] "housePriceIndexFormerOwnerOccupier"       </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [36] "percentageChangeFormerOwnerOccupier"      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [37] "percentageAnnualChangeFormerOwnerOccupier"</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [38] "averagePriceNewBuild"                     </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [39] "housePriceIndexNewBuild"                  </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [40] "percentageChangeNewBuild"                 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [41] "percentageAnnualChangeNewBuild"           </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [42] "averagePriceExistingProperty"             </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [43] "housePriceIndexExistingProperty"          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [44] "percentageChangeExistingProperty"         </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [45] "percentageAnnualChangeExistingProperty"   </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [46] "salesVolumeExistingProperty"              </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [47] "salesVolumeNewBuild"                      </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [48] "salesVolumeCash"                          </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [49] "salesVolumeMortgage"                      </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
 <span class="r-in"><span><span class="fu">ukhp_avail_date_last</span><span class="op">(</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] "2026-10-01"</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Forbidden (HTTP 403).</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Date of length 0</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

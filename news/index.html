@@ -54,6 +54,17 @@
     </div>
 
     <div class="section level2">
+<h2 class="page-header" data-toc-text="1.0.4" id="uklr-104">uklr 1.0.4<a class="anchor" aria-label="anchor" href="#uklr-104"></a></h2>
+<p>uklr is no longer on CRAN. Install it from GitHub with <code>remotes::install_github("kvasilopoulos/uklr")</code>.</p>
+<div class="section level3">
+<h3 id="bug-fixes-1-0-4">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-0-4"></a></h3>
+<ul><li>Queries that match one row now return the same columns as any other query. <code><a href="../reference/ukhp_get.html">ukhp_get()</a></code> and <code><a href="../reference/uktrans_get.html">uktrans_get()</a></code> failed, and <code><a href="../reference/ukppd_get.html">ukppd_get()</a></code> lost the columns of <code>item</code> and <code>optional_item</code> (<a href="https://github.com/kvasilopoulos/uklr/issues/5" class="external-link">#5</a>).</li>
+<li>An <code>optional_item</code> that no transaction has is now a column of <code>NA</code>. It used to be left out.</li>
+<li>
+<code><a href="../reference/uktrans_get.html">uktrans_get()</a></code> now uses the query modifiers <code>limit</code>, <code>offset</code> and <code>order_by</code>, which it ignored.</li>
+</ul></div>
+</div>
+    <div class="section level2">
 <h2 class="page-header" data-toc-text="1.0.3" id="uklr-103">uklr 1.0.3<a class="anchor" aria-label="anchor" href="#uklr-103"></a></h2>
 <div class="section level3">
 <h3 id="bug-fixes-1-0-3">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-0-3"></a></h3>
