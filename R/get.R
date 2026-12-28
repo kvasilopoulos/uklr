@@ -127,21 +127,10 @@ ukppd_get <- function(postcode = "PL6 8RU", item = NULL, optional_item = NULL,
   res %||% return(invisible(NULL))
   if(empty(res)) return(invisible(res))
 
-  # Handle single-row result format (Issue #5)
-  if (ncol(res) == 1 && "value" %in% names(res)) {
-    vals <- res$value
-    res <- tibble::tibble(
-      postcode = vals[1],
-      amount = as.numeric(vals[2]),
-      date = as.Date(vals[3]),
-      category = gsub("@en", "", vals[4])
-    )
-  } else {
-    res <- clear_uri(res)
-    res$amount <- as.numeric(res$amount)
-    res$date <- as.Date(res$date)
-    res$category <- gsub("@en", "", res$category)
-  }
+  res <- clear_uri(res)
+  res$amount <- as.numeric(res$amount)
+  res$date <- as.Date(res$date)
+  res$category <- gsub("@en", "", res$category)
   res
 }
 
@@ -221,7 +210,7 @@ uktrans_get <- function(item = "totalApplicationCountByRegion", region = NULL,
   assert_valid_uktrans_regions(region)
   query <- uktrans_build_sparql(
     .item = item, .region = region, .start_date = start_date,
-    .end_date = end_date)
+    .end_date = end_date, ...)
   res <- process_request(query)
   res %||% return(invisible(NULL))
   if(empty(res)) return(invisible(res))

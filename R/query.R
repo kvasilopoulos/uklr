@@ -75,8 +75,14 @@ sparql <- function(query, endpoint = "http://landregistry.data.gov.uk/landregist
 }
 
 process_json <- function(res) {
-  res <- jsonlite::parse_json(res, simplifyVector = TRUE)$results$bindings
-  as_tibble(sapply(res, function(x) x$value))
+  json <- jsonlite::parse_json(res, simplifyVector = TRUE)
+  rows <- json$results$bindings
+  # `head$vars` has every selected column, `bindings` only those with a value
+  cols <- lapply(json$head$vars, function(x) {
+    rows[[x]]$value %||% rep(NA_character_, NROW(rows))
+  })
+  names(cols) <- json$head$vars
+  as_tibble(cols)
 }
 
 #' Get the sparql query performed with \code{sparql}.

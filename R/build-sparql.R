@@ -202,7 +202,7 @@ ukhp_build_sparql <- function(.item = NULL, .extra = NULL, .region = NULL,
 
 
 ukhp_build_sparql_query <- function(..., item, extra, modifiers) {
-  base_item <- "?region (STR(?dateStr) as ?date) ?housePriceIndex"
+  base_item <- "?region (STR(?dateStr) as ?date)"
   categ_item <- item %!||%
     paste0("?", item, collapse = " ")
   slct <- paste("Select", extra, base_item, categ_item)

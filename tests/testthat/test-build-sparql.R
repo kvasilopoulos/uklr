@@ -59,14 +59,37 @@ test_that("browse", {
   expect_equal(uktrans_browse(), "http://landregistry.data.gov.uk/def/trans")
 })
 
-test_that("single transaction is handled correctly (Issue #5)", {
-  result <- ukppd_get("N13 5UR")
-  expect_s3_class(result, "tbl_df")
-  expect_equal(ncol(result), 4)
-  expect_true("postcode" %in% names(result))
-  expect_true("amount" %in% names(result))
-  expect_true("date" %in% names(result))
-  expect_true("category" %in% names(result))
+test_that("one-row results have the same columns as many-row results (Issue #5)", {
+  one <- ukppd_get("N13 5UR", item = "propertyType", end_date = "2017-01-01")
+  many <- ukppd_get("PL6 8RU", item = "propertyType")
+  expect_equal(nrow(one), 1)
+  expect_equal(one$amount, 1585560)
+  expect_equal(sapply(one, class), sapply(many, class))
+
+  one <- ukhp_get("newport", start_date = "2020-01-01", end_date = "2020-01-31")
+  many <- ukhp_get("newport", limit = 3)
+  expect_equal(nrow(one), 1)
+  expect_equal(sapply(one, class), sapply(many, class))
+
+  one <- uktrans_get(region = "East Anglia", start_date = "2012-01-01",
+                     end_date = "2012-01-31")
+  many <- uktrans_get(region = "East Anglia")
+  expect_equal(nrow(one), 1)
+  expect_equal(sapply(one, class), sapply(many, class))
+})
+
+test_that("ukhp_get returns only the selected items", {
+  expect_named(ukhp_get("newport", item = "salesVolume", limit = 3),
+               c("region", "date", "salesVolume"))
+})
+
+test_that("uktrans_get passes on the query modifiers", {
+  first <- uktrans_get(region = "East Anglia", order_by = "date", limit = 5)
+  expect_equal(nrow(first), 5)
+  expect_false(is.unsorted(first$date))
+  second <- uktrans_get(region = "East Anglia", order_by = "date", limit = 4,
+                        offset = 1)
+  expect_equal(second$date, first$date[-1])
 })
 
 test_that("multiple transactions are handled correctly", {

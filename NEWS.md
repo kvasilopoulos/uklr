@@ -1,5 +1,15 @@
 *This file follows the CRAN `?news` recommendations for Markdown news files.*
 
+# uklr 1.0.4
+
+uklr is no longer on CRAN. Install it from GitHub with `remotes::install_github("kvasilopoulos/uklr")`.
+
+## Bug fixes
+
+* Queries that match one row now return the same columns as any other query. `ukhp_get()` and `uktrans_get()` failed, and `ukppd_get()` lost the columns of `item` and `optional_item` (#5).
+* An `optional_item` that no transaction has is now a column of `NA`. It used to be left out.
+* `uktrans_get()` now uses the query modifiers `limit`, `offset` and `order_by`, which it ignored.
+
 # uklr 1.0.3
 
 ## Bug fixes
