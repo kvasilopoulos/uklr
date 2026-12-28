@@ -5,8 +5,6 @@
 
 <!-- badges: start -->
 
-[![CRAN
-status](https://www.r-pkg.org/badges/version/uklr)](https://CRAN.R-project.org/package=uklr)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![R-CMD-check](https://github.com/kvasilopoulos/uklr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kvasilopoulos/uklr/actions/workflows/R-CMD-check.yaml)
@@ -20,18 +18,12 @@ supports the UK HPI, Transaction Data and Price Paid Data.
 
 ## Installation
 
-Install release version from CRAN
+{uklr} is not on CRAN. Install it from
+[GitHub](https://github.com/kvasilopoulos/uklr):
 
 ``` r
-install.packages("uklr")
-```
-
-You can install the development version from
-[GitHub](https://github.com/) with:
-
-``` r
-# install.packages("devtools")
-devtools::install_github("kvasilopoulos/uklr")
+# install.packages("remotes")
+remotes::install_github("kvasilopoulos/uklr")
 ```
 
 If you encounter a clear bug, please file a reproducible example on
@@ -44,7 +36,7 @@ If you encounter a clear bug, please file a reproducible example on
 library(uklr)
 
 ukhp_get(region = "newport", start_date = "2019-01-01")
-#> # A tibble: 82 × 3
+#> # A tibble: 94 × 3
 #>    region  date       housePriceIndex
 #>    <fct>   <date>               <dbl>
 #>  1 newport 2019-01-01            76  
@@ -57,7 +49,7 @@ ukhp_get(region = "newport", start_date = "2019-01-01")
 #>  8 newport 2019-08-01            79  
 #>  9 newport 2019-09-01            79.2
 #> 10 newport 2019-10-01            78.3
-#> # ℹ 72 more rows
+#> # ℹ 84 more rows
 
 ukppd_get(postcode = "PL6 8RU", start_date = "2015-01-01")
 #> # A tibble: 12 × 4
@@ -77,7 +69,7 @@ ukppd_get(postcode = "PL6 8RU", start_date = "2015-01-01")
 #> 12 PL6 8RU  217750 2025-06-30 Standard price paid transaction
 
 uktrans_get(item = "totalApplicationCountByRegion", region = "East Anglia")
-#> # A tibble: 165 × 3
+#> # A tibble: 176 × 3
 #>    region      date       totalApplicationCountByRegion
 #>    <chr>       <date>                             <dbl>
 #>  1 East Anglia 2011-12-01                         37819
@@ -90,5 +82,5 @@ uktrans_get(item = "totalApplicationCountByRegion", region = "East Anglia")
 #>  8 East Anglia 2012-07-01                         46539
 #>  9 East Anglia 2012-08-01                         45942
 #> 10 East Anglia 2012-09-01                         41976
-#> # ℹ 155 more rows
+#> # ℹ 166 more rows
 ```

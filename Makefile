@@ -7,7 +7,3 @@ build_manual:
 
 check:
 	Rscript -e "devtools::check()"
-
-cran_check:
-	Rscript -e "devtools::check_win_devel(quiet = TRUE)"
-	Rscript -e "devtools::check_rhub(interactive = FALSE)"

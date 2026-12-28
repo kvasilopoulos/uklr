@@ -15,7 +15,6 @@ knitr::opts_chunk$set(
 # uklr <img src='man/figures/logo.png' align="right" height="138.5" />
 
 <!-- badges: start -->
-[![CRAN status](https://www.r-pkg.org/badges/version/uklr)](https://CRAN.R-project.org/package=uklr)
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![R-CMD-check](https://github.com/kvasilopoulos/uklr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kvasilopoulos/uklr/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/kvasilopoulos/uklr/graph/badge.svg)](https://app.codecov.io/gh/kvasilopoulos/uklr)
@@ -25,17 +24,11 @@ The goal of {uklr} is to access data from HM Land Registry Open Data <https://la
 
 ## Installation
 
-Install release version from CRAN
-
-```r
-install.packages("uklr")
-```
-
-You can install the development version from [GitHub](https://github.com/) with:
+{uklr} is not on CRAN. Install it from [GitHub](https://github.com/kvasilopoulos/uklr):
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("kvasilopoulos/uklr")
+# install.packages("remotes")
+remotes::install_github("kvasilopoulos/uklr")
 ```
 
 If you encounter a clear bug, please file a reproducible example on [GitHub](https://github.com/kvasilopoulos/uklr/issues).
